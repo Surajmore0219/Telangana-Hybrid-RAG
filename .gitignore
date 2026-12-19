@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Generated vector database
+vectorstore/
+
+# Streamlit secrets
+.streamlit/secrets.tomlgit status
